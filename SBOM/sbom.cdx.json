@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://niceos.ru"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "niceos-iso-config",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "niceos-iso-config"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2bf2c7df2b44546a7b034cec59b79ed7d4de55cdac23eb0e7718bb2f2e8759e9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "18a766a2896a8e82088b07cd719aed4cc4e0499b2e206da08a632454f752117d"
+        }
+      ],
+      "purl": "pkg:rpm/niceos-iso-config@5.2-1",
+      "type": "library",
+      "version": "5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dfada73e6e134b10f9c893ad8175575f1e1f1be41afcf38835feb5b39b29c9db"
+        }
+      ],
+      "name": "niceos-iso-config-5.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "niceos-iso-config-5.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "niceos-iso-config-5.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fb21400c83632c109e10e9090badabecf02ef4ba4499b2887cae36d17b74b60d"
+        }
+      ],
+      "name": "splash.png",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "splash.png"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "splash.png"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://niceos.ru"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0 AND GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "niceos-iso-config",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "niceos-iso-config"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2bf2c7df2b44546a7b034cec59b79ed7d4de55cdac23eb0e7718bb2f2e8759e9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "18a766a2896a8e82088b07cd719aed4cc4e0499b2e206da08a632454f752117d"
+        }
+      ],
+      "purl": "pkg:rpm/niceos-iso-config@5.2-1",
+      "type": "library",
+      "version": "5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "niceos-iso-config-5.2.tar.gz",
+      "gost12": "9943c110341cb85207e4ce4da3ae259ff9d66331031359e4bbf1645926692d1a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "niceos-iso-config-5.2.tar.gz",
+      "remote_url": null,
+      "sha256": "dfada73e6e134b10f9c893ad8175575f1e1f1be41afcf38835feb5b39b29c9db",
+      "size": 133250,
+      "token": "niceos-iso-config-5.2.tar.gz",
+      "wanted": "niceos-iso-config-5.2.tar.gz"
+    },
+    {
+      "dst_name": "splash.png",
+      "gost12": "e735177217d250ade23b01d134779c139b94ad7a26c6c347e4c99729ebc7e401",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "splash.png",
+      "remote_url": null,
+      "sha256": "fb21400c83632c109e10e9090badabecf02ef4ba4499b2887cae36d17b74b60d",
+      "size": 8046,
+      "token": "splash.png",
+      "wanted": "splash.png"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "niceos-iso-config",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.2-1",
+    "name": "niceos-iso-config",
+    "release": "1",
+    "version": "5.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "niceos-iso-config.spec",
+    "gost12": "471c55e0cb22c45d58f06e1d1c5462527995b70710385ea929d3fd035468635d",
+    "preprocessed_sha256": "6f82672fd8b5f8f2e054b9feeca8c6b91b10f6497f002b7cde2a3115a335ff1d",
+    "sha256": "2bf2c7df2b44546a7b034cec59b79ed7d4de55cdac23eb0e7718bb2f2e8759e9"
+  }
+}
